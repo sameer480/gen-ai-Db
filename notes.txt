@@ -1,2 +1,0 @@
-LangChain is a framework used to build GenAI applications.
-It supports document loaders, chains, and RAG.
